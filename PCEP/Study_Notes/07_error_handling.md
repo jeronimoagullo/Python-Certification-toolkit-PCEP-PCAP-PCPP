@@ -70,6 +70,15 @@ except:
     print("An error occurred!")
 ```
 
+**Handling multiple exceptions in one line:**
+
+```python
+try:
+    # risky code
+except (TypeError, ValueError, ZeroDivisonError):
+    # handle error
+```
+
 ---
 
 ## 4. Main Exceptions in Python
